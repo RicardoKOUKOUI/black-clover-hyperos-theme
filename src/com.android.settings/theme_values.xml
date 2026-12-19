@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MIUI_Theme_Values>
+    <!-- Xiaomi HyperOS Settings: Pitch-Black Obsidian Cards + Crimson Toggles & Accents -->
+    <color name="settings_background">#FF0A0A0D</color>
+    <color name="preference_card_background">#FF141419</color>
+    <color name="accent_color">#FFD91A2A</color>
+    <color name="switch_track_checked">#FFD91A2A</color>
+    <color name="switch_track_unchecked">#FF2A2A32</color>
+    <color name="settings_title_text_color">#FFF5F5F7</color>
+    <color name="settings_summary_text_color">#FF9E9EA8</color>
+</MIUI_Theme_Values>

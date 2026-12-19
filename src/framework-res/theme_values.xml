@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MIUI_Theme_Values>
+    <!-- System-wide Android/HyperOS Dark + Anti-Magic Crimson Accent -->
+    <color name="accent_device_default_dark">#FFD91A2A</color>
+    <color name="accent_device_default_light">#FFD91A2A</color>
+    <color name="system_accent1_500">#FFD91A2A</color>
+    <color name="system_accent1_400">#FFE53946</color>
+    <color name="system_accent1_600">#FFB51422</color>
+    <color name="background_device_default_dark">#FF0A0A0D</color>
+</MIUI_Theme_Values>

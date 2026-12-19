@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MIUI_Theme_Values>
+    <!-- Messages: Obsidian Dark + Crimson Outgoing Bubbles (paired with Yami Sukehiro subtle bg) -->
+    <color name="background">#FF0A0A0D</color>
+    <color name="list_background">#FF0A0A0D</color>
+    <color name="conversation_bg_color">#FF0A0A0D</color>
+    <color name="message_bubble_out_color">#FFD91A2A</color>
+    <color name="message_bubble_in_color">#FF1A1A20</color>
+    <color name="message_text_color_out">#FFFFFFFF</color>
+    <color name="message_text_color_in">#FFF2F2F5</color>
+    <color name="accent_color">#FFD91A2A</color>
+</MIUI_Theme_Values>
