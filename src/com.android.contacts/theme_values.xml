@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MIUI_Theme_Values>
+    <!-- Phone Dialer & Contacts: Obsidian Dark + Crimson Accents (paired with Yami Sukehiro subtle bg) -->
+    <color name="background_primary">#FF0A0A0D</color>
+    <color name="dialer_background_color">#FF0A0A0D</color>
+    <color name="dialpad_primary_text_color">#FFF2F2F5</color>
+    <color name="dialpad_secondary_text_color">#FF9E9EA8</color>
+    <color name="call_button_color">#FFD91A2A</color>
+    <color name="accent_color">#FFD91A2A</color>
+    <color name="action_bar_bg_color">#FF0E0E13</color>
+    <color name="list_item_primary_text">#FFF2F2F5</color>
+    <color name="list_item_secondary_text">#FFA0A0AC</color>
+</MIUI_Theme_Values>

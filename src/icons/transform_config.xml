@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<IconTransform>
+    <PointsMapping>
+        <Point fromX="0" fromY="0" toX="18" toY="18" />
+        <Point fromX="192" fromY="0" toX="174" toY="18" />
+        <Point fromX="0" fromY="192" toX="18" toY="174" />
+        <Point fromX="192" fromY="192" toX="174" toY="174" />
+    </PointsMapping>
+    <IconFilters>
+        <Filter name="Hsl" hueAdjust="0" saturationAdjust="-0.35" lightnessAdjust="-0.15" />
+    </IconFilters>
+</IconTransform>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Lockscreen version="1" frameRate="30" screenWidth="1080" displayDesktop="false">
+    <!-- Lightweight static lockscreen for Redmi 14 / HyperOS (side fingerprint sensor, zero heavy animation) -->
+    <Wallpaper />
+
+    <!-- Subtle top vignette for crisp clock contrast -->
+    <Rectangle x="0" y="0" w="#screen_width" h="540" fillColor="#66000000" />
+
+    <!-- Clean HyperOS Date -->
+    <DateTime x="#screen_width/2" y="160" align="center" color="#D91A2A" size="38" format="EEEE d MMM" />
+
+    <!-- Large crisp HyperOS Clock -->
+    <DateTime x="#screen_width/2" y="220" align="center" color="#F5F5F7" size="188" format="HH:mm" />
+
+    <!-- Subtle KRX_404 signature near bottom (no on-screen fingerprint icon) -->
+    <Text x="#screen_width/2" y="#screen_height-140" align="center" color="#B8F5F5F7" size="30" text="◆  K R X _ 4 0 4  ◆" />
+
+    <!-- Lightweight swipe-up unlock -->
+    <Unlocker name="unlocker" bounceInitSpeed="2000" bounceAcceleration="3000">
+        <StartPoint x="0" y="#screen_height-380" w="#screen_width" h="380" />
+        <EndPoint x="0" y="#screen_height-780" w="#screen_width" h="300">
+            <Path x="0" y="#screen_height-380" tolerance="150">
+                <Position x="0" y="#screen_height-380" />
+                <Position x="0" y="#screen_height-780" />
+            </Path>
+        </EndPoint>
+    </Unlocker>
+</Lockscreen>
